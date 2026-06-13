@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+     <h1>Guess the Secret Number(0-10)</h1>
+
+     <input type="number" id="guess" min="1" max="10"> 
+     <button onclick="checkGuess()">Guess</button>
+     <p id="result"></p>
+     <script>
+        let secretNumber = 7;
+
+        function checkGuess(){
+            let userGuess= Number(document.getElementById("guess").value);
+            let result = document.getElementById("result");
+
+            if(userGuess ==secretNumber){
+                result.innerHTML="Correct! You Guessed the secret number!";
+            }
+            else if (userGuess<secretNumber){
+                result.innerHTML = "too Low! try again."
+            }
+            else{
+                result.innerHTML = "too high! Try again."
+            }
+        }
+
+     </script>
+    
+</body>
+</html>
